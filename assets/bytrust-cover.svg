@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">byTrust</title>
+  <desc id="desc">Ilustração de um selo de autenticidade sendo verificado, com a conquista nacional da equipe em destaque.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1">
+      <stop stop-color="#191621"/>
+      <stop offset="1" stop-color="#432033"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#efab72" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#efab72" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#b36a58"/>
+      <stop offset="1" stop-color="#ffe3ae"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="240" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="url(#surface)"/>
+    <ellipse cx="728" cy="123" rx="233" ry="160" fill="url(#glow)"/>
+    <g fill="none" stroke="#f4ac94" opacity=".17">
+      <circle cx="730" cy="120" r="152"/><circle cx="730" cy="120" r="130"/><circle cx="730" cy="120" r="107"/>
+      <path d="M493 120h467M730 0v240M602 0l256 240M602 240 858 0"/>
+    </g>
+    <path d="M622 81V54h27m162 0h27v27m0 78v27h-27m-162 0h-27v-27" fill="none" stroke="#e7a991" stroke-width="1.5"/>
+    <path d="M621 120h218" stroke="#ffdaaa" stroke-width="1" opacity=".5"/>
+    <circle cx="730" cy="120" r="70" fill="#362031" stroke="url(#gold)" stroke-width="2"/>
+    <circle cx="730" cy="120" r="62" fill="none" stroke="#e7a991" stroke-dasharray="1 5" stroke-width="2"/>
+    <path d="M730 82c14 10 24 12 33 12v25c0 17-13 32-33 42-20-10-33-25-33-42V94c9 0 19-2 33-12Z" fill="url(#gold)"/>
+    <path d="m715 120 11 11 21-23" fill="none" stroke="#362031" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="system-ui, Segoe UI, Arial, sans-serif">
+      <text x="51" y="111" fill="#fff5eb" font-size="70" font-weight="750" letter-spacing="-3">byTrust</text>
+      <text x="54" y="158" fill="#ffd3a6" font-size="24" font-weight="650">Campeão nacional · JA Americas 2026</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="239" rx="13.5" fill="none" stroke="#b37b74" stroke-opacity=".57"/>
+</svg>
