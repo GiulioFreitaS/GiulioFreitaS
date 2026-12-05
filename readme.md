@@ -1,51 +1,60 @@
 <p align="center">
-  <img src="./assets/eclipse.svg" width="960" alt="Eclipse ilustrado em azul-gelo com pontos de luz em órbita">
+  <a href="https://github.com/midnightshady/midnightshady/blob/bbcf341684de414fbc8232c5090fd907f2ea97dd/assets/ascihand-removebg-preview.png">
+    <img src="./assets/profile-aura/readme-aura-component-0-0db92da6.svg" width="880" alt="As mãos de Deus e Adão quase se tocam em uma releitura pontilhada de A Criação de Adão, com uma janela de computador retrô ao fundo">
+  </a>
 </p>
 
 <h1 align="center">E aí, eu sou o Giulio 👋</h1>
 
-### Sobre mim
+<p align="center"><strong>Estudante de Desenvolvimento de Sistemas</strong></p>
 
-<table width="100%">
-  <tr>
-    <td width="138" align="center"><img src="./assets/about-terminal.svg" width="112" alt="Terminal com cursor animado"></td>
-    <td>
-      <strong>Estudante de Desenvolvimento de Sistemas</strong><br>
-      ETEC Zona Leste · São Paulo<br><br>
-      Exploro <strong>DevOps e Cloud</strong> com labs de Linux e automação em Bash no <a href="https://github.com/GiulioFreitaS/DevOps_Saga">DevOps Saga</a>.<br>
-      Aberto a estágio e Jovem Aprendiz em tecnologia.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/GiulioFreitaS/DevOps_Saga">
+    <img src="./assets/profile-aura/readme-aura-component-1-5b9f539f.svg" width="298" alt="Abrir DevOps Saga no GitHub">
+  </a>
+</p>
 
-### Stack
+<h2 align="center">Sobre mim</h2>
 
-![Git](https://img.shields.io/badge/Git-273f5c?style=flat-square&logo=git&logoColor=a6d4ff) ![Linux](https://img.shields.io/badge/Linux-303750?style=flat-square&logo=linux&logoColor=d3e4f5) ![Bash](https://img.shields.io/badge/Bash-2a4053?style=flat-square&logo=gnubash&logoColor=b8e4fe) ![TypeScript](https://img.shields.io/badge/TypeScript-253952?style=flat-square&logo=typescript&logoColor=a5d2ff) ![React](https://img.shields.io/badge/React-243d51?style=flat-square&logo=react&logoColor=a2e7fd) ![PHP](https://img.shields.io/badge/PHP-363652?style=flat-square&logo=php&logoColor=cbd0ff) ![MySQL](https://img.shields.io/badge/MySQL-29394d?style=flat-square&logo=mysql&logoColor=bad9f6)
+Curto criar aplicações web e explorar como elas rodam fora do ambiente de desenvolvimento. No [DevOps Saga](https://github.com/GiulioFreitaS/DevOps_Saga), registro meus estudos de **DevOps e Cloud** com laboratórios de Linux e automação em Bash.
 
-### Projetos em destaque
+Estou aberto a oportunidades de **estágio e Jovem Aprendiz em tecnologia**.
 
-<table width="100%">
-  <tr>
-    <td>
-      <ul>
-        <li><a href="https://github.com/GiulioFreitaS/byTrust"><strong>byTrust</strong></a> · Plataforma de verificação de autenticidade de produtos.</li>
-        <li><a href="https://github.com/GiulioFreitaS/Eventify"><strong>Eventify</strong></a> · Eventos e ingressos digitais na web e no Android.</li>
-        <li><a href="https://github.com/GiulioFreitaS/Projeto-AtlasMundi"><strong>AtlasMundi</strong></a> · Dados de países e previsão do tempo em PHP.</li>
-      </ul>
-    </td>
-    <td width="138" align="center"><img src="./assets/project-windows.svg" width="112" alt="Janelas de projeto com uma linha de código animada"></td>
-  </tr>
-</table>
+<h2 align="center">Tecnologias</h2>
 
-### Conquistas
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,git,ts,react,php,mysql&amp;theme=dark" width="392" alt="Linux, Bash, Git, TypeScript, React, PHP e MySQL">
+</p>
 
-- 🏆 Campeão nacional da **JA Americas 2026** com a equipe do byTrust, em uma iniciativa em parceria com o Mercado Livre.
-- 🎤 Apresentação do **Eventify à IBM** com a equipe do projeto.
+<h2 align="center">Projetos em destaque</h2>
 
-### Contato
+| Projeto | O que faz |
+| --- | --- |
+| **[byTrust](https://github.com/GiulioFreitaS/byTrust)** | Plataforma de verificação da autenticidade de produtos. |
+| **[Eventify](https://github.com/GiulioFreitaS/Eventify)** | Plataforma de eventos e ingressos digitais para web e Android. |
+| **[AtlasMundi](https://github.com/GiulioFreitaS/Projeto-AtlasMundi)** | Consulta de dados de países e previsão do tempo em PHP. |
+| **[DevOps Saga](https://github.com/GiulioFreitaS/DevOps_Saga)** | Laboratórios de Linux, scripts em Bash e prática de automação. |
 
-[![LinkedIn de Giulio Pimentel](https://img.shields.io/badge/LinkedIn-Giulio_Pimentel-294969?style=flat-square&logo=linkedin&logoColor=d7eaff)](https://www.linkedin.com/in/giulio-pimentel)
+<h2 align="center">Conquistas</h2>
 
-### Contribuições
+- 🏆 Campeão nacional da **JA Americas 2026** com a equipe do byTrust, em iniciativa em parceria com o Mercado Livre.
+- 🎤 Apresentei o **Eventify à IBM** com a equipe do projeto.
 
-![Gráfico de contribuições no GitHub nos últimos 30 dias](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GiulioFreitaS&days=30&height=290&bg_color=10161f&color=cadcf1&line=a4caed&point=e0efff&area_color=587da7&area=true&hide_title=true&border_color=354a63&radius=7)
+<h2 align="center">Contato</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/giulio-pimentel">
+    <img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="44" height="44" alt="LinkedIn de Giulio Pimentel">
+  </a>
+</p>
+
+<h2 align="center">Contribuições</h2>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GiulioFreitaS&amp;days=14&amp;width=540&amp;height=250&amp;bg_color=131419&amp;color=e4ddeb&amp;line=b7a5df&amp;point=ebdfff&amp;area_color=665887&amp;area=true&amp;hide_title=true&amp;border_color=302d38&amp;radius=10">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GiulioFreitaS&amp;days=30&amp;width=880&amp;height=240&amp;bg_color=131419&amp;color=e4ddeb&amp;line=b7a5df&amp;point=ebdfff&amp;area_color=665887&amp;area=true&amp;hide_title=true&amp;border_color=302d38&amp;radius=10" width="880" alt="Gráfico das contribuições recentes de Giulio no GitHub">
+  </picture>
+</p>
+
+<p align="center"><sub><a href="https://github.com/midnightshady/midnightshady/blob/bbcf341684de414fbc8232c5090fd907f2ea97dd/assets/ascihand-removebg-preview.png">Banner via @midnightshady</a> · <a href="https://github.com/collectioneur/readme-aura">readme-aura</a></sub></p>
