@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" role="img" aria-labelledby="title">
+  <title id="title">Janelas de projeto com uma linha de código animada</title>
+  <style>
+    #front { animation: hover 4.6s ease-in-out infinite; }
+    #entry { stroke-dasharray: 36; animation: type 4.6s ease-in-out infinite; }
+    @keyframes hover { 50% { transform: translateY(-6px); } }
+    @keyframes type { 0%, 12% { stroke-dashoffset: 36; } 55%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -36; } }
+    @media (prefers-reduced-motion: reduce) { #front, #entry { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="window" x2="1" y2="1"><stop stop-color="#263a51"/><stop offset="1" stop-color="#101722"/></linearGradient>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#a8c5e5" opacity=".32"/></pattern>
+  </defs>
+  <rect width="160" height="144" rx="9" fill="#10161f"/>
+  <rect width="160" height="144" rx="9" fill="url(#dots)"/>
+  <rect x="28" y="38" width="88" height="75" rx="5" fill="#141f2d" stroke="#6b809e"/>
+  <g id="front">
+    <rect x="43" y="24" width="88" height="75" rx="5" fill="url(#window)" stroke="#a9bed8"/>
+    <path d="M43 40h88" stroke="#647a98"/>
+    <g fill="#b3cceb"><circle cx="51" cy="32" r="1.5"/><circle cx="57" cy="32" r="1.5" opacity=".64"/><circle cx="63" cy="32" r="1.5" opacity=".42"/></g>
+    <path d="m71 54-7 7 7 7m30-14 7 7-7 7m-12-17-6 20" fill="none" stroke="#c5def7" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M61 82h53" stroke="#708ba9" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+    <path id="entry" d="M61 82h36" stroke="#cee8ff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

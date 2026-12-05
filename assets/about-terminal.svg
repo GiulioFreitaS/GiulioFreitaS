@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" role="img" aria-labelledby="title">
+  <title id="title">Terminal com cursor animado</title>
+  <style>
+    #cursor { animation: pulse 1.6s ease-in-out infinite; }
+    #scan { animation: scan 4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .2; } }
+    @keyframes scan { 0%, 15% { transform: translateY(-10px); opacity: 0; } 35% { opacity: .8; } 76%, 100% { transform: translateY(55px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { #cursor, #scan { animation: none; } #scan { display: none; } }
+  </style>
+  <defs>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#1e2d40"/><stop offset="1" stop-color="#0c121b"/></linearGradient>
+    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0v8" fill="none" stroke="#52667d" stroke-opacity=".38" stroke-width=".7"/></pattern>
+    <clipPath id="panel"><rect x="26" y="44" width="108" height="56" rx="2"/></clipPath>
+  </defs>
+  <rect width="160" height="144" rx="9" fill="#10161f"/>
+  <rect x="1" y="1" width="158" height="142" rx="8" fill="url(#grid)"/>
+  <rect x="26" y="29" width="116" height="93" rx="7" fill="#050912" opacity=".54"/>
+  <rect x="22" y="24" width="116" height="93" rx="7" fill="url(#screen)" stroke="#91aac9"/>
+  <path d="M22 43h116" stroke="#5f7896"/>
+  <g fill="#a9bad3"><circle cx="32" cy="34" r="2.1"/><circle cx="40" cy="34" r="2.1" opacity=".65"/><circle cx="48" cy="34" r="2.1" opacity=".42"/></g>
+  <path d="m38 55 8 7-8 7m16 0h13" fill="none" stroke="#d4e9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 82h59m-59 10h40" stroke="#809dbe" stroke-width="2" stroke-linecap="round" opacity=".73"/>
+  <rect id="cursor" x="74" y="58" width="8" height="12" rx="1" fill="#c4e1ff"/>
+  <g clip-path="url(#panel)"><path id="scan" d="M26 45h108" stroke="#93c7f3" opacity="0"/></g>
+</svg>
