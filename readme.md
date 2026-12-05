@@ -22,8 +22,20 @@ Estou aberto a oportunidades de **estágio e Jovem Aprendiz em tecnologia**.
 
 <h2 align="center">Tecnologias</h2>
 
+<h3 align="center">Linguagens</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,ts,react,php,mysql&amp;theme=dark" width="392" alt="Linux, Bash, Git, TypeScript, React, PHP e MySQL">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,kotlin,php,bash,powershell&amp;theme=dark" width="392" alt="">
+  <br>
+  JavaScript · TypeScript · Java · Kotlin · PHP · SQL · Bash · PowerShell
+</p>
+
+<h3 align="center">Web e ferramentas</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,mysql,git,linux&amp;theme=dark" width="336" alt="">
+  <br>
+  HTML · CSS · React · MySQL · Git · Linux
 </p>
 
 <h2 align="center">Projetos em destaque</h2>
